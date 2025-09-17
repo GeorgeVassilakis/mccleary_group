@@ -3,11 +3,11 @@
 # Link to Google Scholar: https://scholar.google.com/citations?user=riqZRtoAAAAJ&hl=en
 
 # 2025 Publications
-- title: "On Soft Clustering For Correlation Estimators: Model Uncertainty, Differentiability, and Surrogates"
+- title: "On Soft Clustering For Correlation Estimators"
   authors: "E. Berman, S. Pandya, J. McCleary, M. Shuntov, C. Casey, N. Drakos, et al."
-  journal: "arXiv preprint arXiv:2504.06174"
+  journal: "Open Journal of Astrophysics"
   year: 2025
-  link: "https://arxiv.org/abs/2504.06174"
+  link: "https://astro.theoj.org/article/144313-on-soft-clustering-for-correlation-estimators"
   tags: ["methods", "clustering", "cosmology"]
 
 - title: "The COSMOS-Web Lens Survey (COWLS) I: Discovery of> 100 high redshift strong lenses in contiguous JWST imaging"
