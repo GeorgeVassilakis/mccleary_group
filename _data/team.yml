@@ -14,12 +14,6 @@
   image: "/assets/images/team/ssaha.jpg"
   research: "Topics: SuperBIT, lensing analysis, CMB lensing"
 
-- name: "Bryanne McDonough"
-  status: "current"
-  role: "Postdoctoral Fellow"
-  image: "/assets/images/team/bmcdonough.jpg"
-  research: "Topics: computational astrophysics, galaxy evolution"
-
 - name: "Eric Habjan"
   status: "current"
   role: "PhD Student"
@@ -51,6 +45,12 @@
   research: "Topics: COSMOS-Web"
 
 # Past Members
+- name: "Bryanne McDonough"
+  status: "past"
+  role: "Postdoctoral Fellow"
+  current_position: "Assistant Professor of Physics at Adelphi University"
+  image: "/assets/images/team/bmcdonough.jpg"
+  
 - name: "Maya Amit"
   status: "past"
   role: "Undergraduate Student"
@@ -60,7 +60,7 @@
 - name: "Georgios Vassilakis"
   status: "past"
   role: "Undergraduate Student"
-  current_position: "PhD Student at Cambridge University"
+  current_position: "PhD Student at The University of Cambridge"
   image: "/assets/images/team/gvassilakis.png"
 
 # Add more team members following this format:
