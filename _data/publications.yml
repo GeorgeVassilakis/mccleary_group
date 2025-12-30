@@ -5,28 +5,28 @@
 # 2025 Publications
 - title: "On Soft Clustering For Correlation Estimators"
   authors: "E. Berman, S. Pandya, J. McCleary, M. Shuntov, C. Casey, N. Drakos, et al."
-  journal: "Open Journal of Astrophysics"
+  journal: "Open Journal of Astrophysics, 8, 135"
   year: 2025
   link: "https://astro.theoj.org/article/144313-on-soft-clustering-for-correlation-estimators"
   tags: ["methods", "clustering", "cosmology"]
 
 - title: "The COSMOS-Web Lens Survey (COWLS) I: Discovery of> 100 high redshift strong lenses in contiguous JWST imaging"
   authors: "J. Nightingale, G. Mahler, J. McCleary, Q. He, N.B. Hogg, A. Amvrosiadis, et al."
-  journal: "arXiv preprint arXiv:2503.08777"
+  journal: "Monthly Notices of the Royal Astronomical Society, 543, 1, 203-222"
   year: 2025
   link: "https://arxiv.org/abs/2503.08777"
   tags: ["lensing", "JWST", "COSMOS-Web"]
 
 - title: "The COSMOS-Web Lens Survey (COWLS) II: depth, resolution, and NIR coverage from JWST reveal 17 spectacular lenses"
   authors: "G. Mahler, J.W. Nightingale, N.B. Hogg, G. Gozaliasl, J. McCleary, Q. He, et al."
-  journal: "arXiv preprint arXiv:2503.08782"
+  journal: ""
   year: 2025
-  link: "https://arxiv.org/abs/2503.08782"
+  link: "Monthly Notices of the Royal Astronomical Society: Letters, 544, 1, L8-L14"
   tags: ["lensing", "JWST", "COSMOS-Web"]
 
 - title: "The COSMOS-Web Lens Survey (COWLS) III: forecasts versus data"
   authors: "N.B. Hogg, J.W. Nightingale, Q. He, J. McCleary, G. Mahler, A. Amvrosiadis, et al."
-  journal: "arXiv preprint arXiv:2503.08785"
+  journal: "Monthly Notices of the Royal Astronomical Society, 5441, 782-798"
   year: 2025
   link: "https://arxiv.org/abs/2503.08785"
   tags: ["lensing", "JWST", "COSMOS-Web"]
